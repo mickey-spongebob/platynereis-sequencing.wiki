@@ -1,0 +1,1 @@
+The name Platynereis has no clear etymology stated, Platy – is Greek for broad, wide, flat – and Nereis – Greek for a sea nymph, child of the sea and earth gods in Greek mythology- in many a sense, describing the lifestyle as well as the morphology of the animal.
